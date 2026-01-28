@@ -1,0 +1,29 @@
+{
+  "name": "financeiro-app",
+  "version": "1.0.0",
+  "description": "Aplicação de Gestão Financeira",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "next": "16.0.4",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "axios": "^1.6.0",
+    "aws-amplify": "^6.0.0",
+    "@aws-amplify/ui-react": "^5.0.0",
+    "chart.js": "^4.4.0",
+    "react-chartjs-2": "^5.2.0",
+    "zustand": "^4.4.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "typescript": "^5"
+  }
+}
